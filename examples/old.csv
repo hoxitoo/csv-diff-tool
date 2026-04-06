@@ -1,0 +1,5 @@
+id,name,price,status
+1,Alpha,10,active
+2,Beta,20,active
+3,Gamma,30,inactive
+4,Delta,40,active
